@@ -36,11 +36,9 @@ function uiux() {
         <Singlecourse
           courseTitle="UI/UX"
           courseImage={courseImages.ux}
-          aboutCourseText="Companies only hire UI/UX designers who can prove they understand how real users interact with apps and websites. Our UI/UX design course teaches you to research user needs, design intuitive interfaces, and create prototypes that actually work before developers build them. You’ll learn from day one that design isn’t art—it’s solving problems.
+          aboutCourseText="Good interface design starts with understanding the people who will use it. This UI/UX design course introduces user research, wireframing, interaction design, and prototyping with Figma and Adobe XD.
 
-You’ll master Figma, the industry standard for design collaboration, plus Adobe XD for prototyping. You’ll learn user research methods, wireframing, interaction design, and usability testing. You’ll redesign real apps and websites, getting feedback from actual users, then iterate based on data. By month two, you’ve built a professional portfolio. By month three, you understand design like companies expect.
-
-Tech startups, fintech firms, and e commerce companies across Lagos actively hire UI/UX designers. You’ll be ready to land junior design roles, freelance high value design projects, or startup design positions."
+You will turn user needs into interface ideas, make clickable prototypes, and refine your designs using feedback. App and website exercises give you practice with the UX design process and examples of your work to build on."
           courseOutline={["Figma", "Adobe xd", "Adobe Illustrator"]}
           coursePrice="200,000"
           courseDuration="3 months"

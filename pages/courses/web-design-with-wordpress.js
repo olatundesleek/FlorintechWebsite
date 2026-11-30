@@ -35,13 +35,9 @@ function WebDesignWithWordpress() {
       <Singlecourse
         courseTitle="Website Design with Wordpress"
         courseImage={courseImages.wordpress}
-        aboutCourseText="WordPress powers 60% of all websites and if you can build WordPress sites, you can generate income immediately. Our WordPress web design course teaches you to create stunning, professional websites without writing a single line of code. Within weeks, you'll be able to build client ready sites.
+        aboutCourseText="WordPress lets you build and manage websites without writing every feature from scratch. In this course, you will set up a site, choose and customize a theme, work with plugins, organize content, and prepare the site for launch.
 
-If you want to learn web design in Lagos, this is a practical start for anyone seeking computer training for beginners, online computer courses, or a professional path into digital careers. We also support learners who want affordable coding classes in Lagos and those searching for a best web development school in Lagos that offers hands-on training with real projects and simple computer training fees.
-
-You'll learn WordPress from installation to launch: choosing the right theme, customizing with plugins, creating SEO optimized content, adding e commerce, and managing security. You'll build real websites—a restaurant site, an online store, a portfolio—that you can show potential clients. By week five, you can confidently handle small business websites. By week six, you're ready to take paying projects.
-
-This skill is perfect for side income or a full business. Design agencies and small businesses constantly need WordPress professionals. You'll be able to build and sell websites to small businesses, restaurants, and entrepreneurs across Lagos and Nigeria."
+You will practise by creating sites such as a portfolio, restaurant website, or online store, and learn the basics of SEO and maintenance. This WordPress web design course is a practical introduction for anyone starting out with website creation."
         courseOutline={[
           "Introduction to Web Design & WordPress",
           "Exploring the WordPress Dashboard",

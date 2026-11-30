@@ -328,13 +328,14 @@ a {
 
 .gallery-card-image {
   position: relative;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 4/3;
   overflow: hidden;
   background: #e9eef3;
 }
 
 .gallery-card-image img {
-  object-fit: cover;
+  -o-object-fit: cover;
+     object-fit: cover;
 }
 
 .gallery-card-content {
@@ -362,6 +363,7 @@ a {
 
 .gallery-view-button {
   display: block;
+  width: -moz-fit-content;
   width: fit-content;
   margin: 38px auto 0;
   padding: 13px 24px;
@@ -386,12 +388,10 @@ a {
   .gallery-preview {
     padding: 65px 0 30px;
   }
-
   .gallery-page-content {
     padding: 58px 16px 80px;
   }
 }
-
 .gallery-hero {
   position: relative;
   overflow: hidden;
@@ -482,15 +482,15 @@ a {
 .gallery-card-image {
   display: block;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 4/3;
 }
 
-.gallery-card:nth-child(5n + 1) .gallery-card-image {
-  aspect-ratio: 4 / 5;
+.gallery-card:nth-child(5n+1) .gallery-card-image {
+  aspect-ratio: 4/5;
 }
 
-.gallery-card:nth-child(5n + 4) .gallery-card-image {
-  aspect-ratio: 5 / 4;
+.gallery-card:nth-child(5n+4) .gallery-card-image {
+  aspect-ratio: 5/4;
 }
 
 .gallery-card-image img {
@@ -601,7 +601,7 @@ a {
 }
 
 .gallery-skeleton-image {
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 4/3;
   background: linear-gradient(90deg, #e8edf2 25%, #f6f8fa 50%, #e8edf2 75%);
   background-size: 200% 100%;
   animation: gallery-skeleton 1.4s ease-in-out infinite;
@@ -627,10 +627,13 @@ a {
 }
 
 @keyframes gallery-skeleton {
-  from { background-position: 100% 0; }
-  to { background-position: -100% 0; }
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: -100% 0;
+  }
 }
-
 .gallery-lightbox {
   position: fixed;
   inset: 0;
@@ -683,7 +686,7 @@ a {
   grid-template-rows: minmax(260px, 68vh) auto;
   align-items: center;
   justify-items: stretch;
-  width: min(1100px, calc(100vw - 32px));
+  width: min(1100px, 100vw - 32px);
   max-width: calc(100vw - 32px);
   max-height: calc(100vh - 32px);
   min-height: 0;
@@ -714,7 +717,8 @@ a {
 
 .gallery-lightbox-image-content {
   z-index: 2;
-  object-fit: contain;
+  -o-object-fit: contain;
+     object-fit: contain;
 }
 
 .gallery-lightbox-previous,
@@ -756,7 +760,7 @@ a {
 }
 
 .gallery-lightbox-caption {
-  grid-column: 1 / -1;
+  grid-column: 1/-1;
   padding: 16px 14px 0;
   max-width: 100%;
   overflow-wrap: anywhere;
@@ -795,12 +799,10 @@ a {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
-
 @media screen and (max-width: 600px) {
   .gallery-hero {
     padding: 58px 18px 62px;
   }
-
   .gallery-filters {
     flex-wrap: nowrap;
     justify-content: flex-start;
@@ -810,27 +812,21 @@ a {
     overflow-x: auto;
     scrollbar-width: thin;
   }
-
   .gallery-grid {
     grid-template-columns: 1fr;
     gap: 20px !important;
   }
-
-  .gallery-card:nth-child(5n + 1) .gallery-card-image,
-  .gallery-card:nth-child(5n + 4) .gallery-card-image {
-    aspect-ratio: 4 / 3;
+  .gallery-card:nth-child(5n+1) .gallery-card-image,
+  .gallery-card:nth-child(5n+4) .gallery-card-image {
+    aspect-ratio: 4/3;
   }
-
   .gallery-card-overlay {
     display: none;
   }
-
   .gallery-lightbox {
     padding: 12px;
   }
-
   .gallery-lightbox-close {
-
     top: 12px;
     right: 12px;
     width: 32px;
@@ -839,9 +835,8 @@ a {
     min-height: 32px;
     font-size: 1.5rem;
   }
-
   .gallery-lightbox-panel {
-    width: min(100%, calc(100vw - 20px));
+    width: min(100%, 100vw - 20px);
     max-width: calc(100vw - 20px);
     max-height: calc(100vh - 20px);
     grid-template-columns: 1fr 1fr;
@@ -849,21 +844,17 @@ a {
     padding: 44px 10px 14px;
     border-radius: 18px;
   }
-
   .gallery-lightbox-caption {
     padding: 8px 10px 0;
   }
-
   .gallery-lightbox-description {
     max-height: 110px;
   }
-
   .gallery-lightbox-image {
-    grid-column: 1 / -1;
+    grid-column: 1/-1;
     grid-row: 1;
     border-radius: 12px;
   }
-
   .gallery-lightbox-previous,
   .gallery-lightbox-next {
     grid-row: 2;
@@ -873,21 +864,45 @@ a {
     min-height: 40px;
     margin: 8px 4px 0;
   }
-
   .gallery-lightbox-previous {
     grid-column: 1;
   }
-
   .gallery-lightbox-next {
     grid-column: 2;
   }
-
   .gallery-lightbox-caption {
     grid-row: 3;
     padding: 12px 8px 0;
   }
 }
+.course-main-content {
+  padding: 20px 2vw 34px;
+}
+@media screen and (max-width: 600px) {
+  .course-main-content {
+    padding: 10px 20px;
+  }
+}
+.course-main-content .divider {
+  overflow: hidden;
+  height: 2px;
+  width: 100%;
+  margin-top: 25px;
+  margin-bottom: 25px;
+  background-color: #eef0f5;
+}
+.course-main-content .divider-content {
+  transition: 0.5s;
+  background-color: #ddbc65;
+  height: 100%;
+  width: 100%;
+  transform: translateX(-500px);
+  opacity: 0;
+}
 
+.trending-section-course-header {
+  width: 60%;
+}
 .trending-section-title-text {
   margin: 50px 0;
   color: #fff;

@@ -35,11 +35,9 @@ function BackendDevelopment() {
       <Singlecourse
         courseTitle="Back-End Development with Node Js"
         courseImage={courseImages.nodejs}
-        aboutCourseText="Every website needs a backend—the invisible engine that stores data, processes payments, and powers everything users see. Node.js dominates backend development because it's fast, scalable, and built on JavaScript. Our backend development with Node.js course teaches you to become a backend specialist who builds the APIs that power modern applications.
+        aboutCourseText="A web app needs more than the pages people see. In this backend development course, you will use Node.js and Express to build REST APIs and connect them to SQL and MongoDB databases.
 
-You'll start with Node.js fundamentals, then build production-grade REST APIs using Express.js. You'll master databases (SQL and MongoDB), authentication, real-time features with WebSockets, and deployment. By month three, you've built a full social media backend from scratch. By month four, you understand caching, performance optimization, and security like a professional.
-
-Nigeria's fintech and tech companies desperately need backend developers. You'll be job-ready for remote contracts, corporate roles, or architecting systems for startups and growing businesses."
+The course also covers authentication, real-time features with WebSockets, deployment, caching, performance, and security fundamentals. Practical exercises show how these pieces work together behind a data-driven application."
         courseOutline={[
           "Introduction to Backend Development and Node.js Basics",
           "Introduction to Node.js Modules and NPM",

@@ -35,11 +35,9 @@ function desktoppublishing() {
       <Singlecourse
         courseTitle=" Desktop Publishing"
         courseImage={courseImages.desktoppublishing}
-        aboutCourseText="Desktop publishing skills are essential for creating polished documents, flyers, brochures, and marketing materials that stand out. Our desktop publishing course teaches you to transform basic ideas into publication ready designs using industry tools like CorelDRAW, Photoshop, and Microsoft Publisher.
+        aboutCourseText="Need to put together a flyer, brochure, or newsletter? This desktop publishing course covers the layout and typography skills behind clear, polished print and digital materials. You will also learn image editing, colour, and how to prepare files for print.
 
-You'll start with typography and layout fundamentals, then master software tools one by one. You'll learn image editing, color theory, and print preparation. By week two, you're creating professional flyers. By week six, you can design brochures, newsletters, and business materials.
-
-This skill is in constant demand—marketing agencies, print houses, and small businesses all need desktop publishing professionals. You can take freelance projects designing book covers, menus, and marketing collateral. You'll be ready to work as an in house designer, take remote freelance projects, or freelance to local businesses and agencies."
+The course uses CorelDRAW, Photoshop, and Microsoft Publisher. Practice projects take you from an initial idea to a finished publication, making this a useful starting point for graphic design and print production."
         courseOutline={[
           "Computer Fundamentals and information tech",
           "Typing Tutor",

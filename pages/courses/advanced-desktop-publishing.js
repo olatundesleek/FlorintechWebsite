@@ -35,11 +35,9 @@ function AdvancedDesktopDublishing() {
       <Singlecourse
         courseTitle="Advanced Desktop Publishing"
         courseImage={courseImages.advanceddesktoppublishing}
-        aboutCourseText="If you already know the basics, our advanced desktop publishing course takes you to professional level expertise in Adobe InDesign, Photoshop, and Illustrator. You'll create the designs that brands use across campaigns—complex layouts, cutting edge visuals, and multi page publications.
+        aboutCourseText="Already comfortable with the basics of desktop publishing? This advanced course helps you take your layouts and graphics further using Adobe InDesign, Photoshop, and Illustrator. You will practise photo retouching, vector illustration, brand design, and multi-page layouts for books and magazines.
 
-This course assumes you know fundamentals and teaches you advanced techniques: color correction and retouching in Photoshop, vector design and branding in Illustrator, professional book and magazine layouts in InDesign. You'll handle client projects with tight deadlines and high standards. You'll optimize files for print and digital, manage professional workflows, and build designs that actually sell.
-
-Design professionals with these skills work with major brands and studios. You'll be ready to lead design projects, manage junior designers, work on high end brands, or take lucrative freelance contracts from local and international clients."
+You will also prepare artwork for print and digital publishing, working from a project brief through to final files. It is a practical next step for anyone looking to improve their advanced desktop publishing skills."
         courseOutline={[
           "All Courses in Desktop Publishing",
           "Powerpoint",

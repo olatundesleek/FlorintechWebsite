@@ -34,11 +34,9 @@ function ThreeDAnimation() {
       <Singlecourse
         courseTitle="3D Animation & Modeling"
         courseImage={courseImages.threedanimation}
-        aboutCourseText="3D animation is transforming entertainment, advertising, and design globally. From animated movies to architectural visualizations, game assets to product demonstrations, 3D animators command premium salaries and unlimited freelance opportunities. Our comprehensive 3D animation course teaches you to create stunning three-dimensional worlds and characters using industry-standard tools.
+        aboutCourseText="Explore how a simple idea becomes a finished 3D scene. In this Blender course, you will learn modelling, environment building, character rigging, animation, and rendering, which are the main steps involved in creating 3D work.
 
-Starting with 3D modeling fundamentals in Blender, you'll learn to sculpt characters, create environments, and build complex scenes. Then move into rigging—the technical process of giving models a digital skeleton so they can move. Finally, master animation principles applied to 3D, from simple object movement to complex character animation. You'll learn rendering techniques to bring your scenes to photorealistic life.
-
-Throughout the course, you'll complete projects that go into your professional portfolio. By the end, you'll create a full 3D animated sequence—from concept to final render. Studios, game developers, and advertising agencies across Africa are hiring skilled 3D animators."
+Guided projects give you a chance to take a scene from an early concept through to a rendered animation. This 3D animation training is a practical introduction for anyone interested in character animation, games, or digital design."
         courseOutline={[
           "Introduction to 3D Graphics and Animation",
           "3D Space and Coordinates",

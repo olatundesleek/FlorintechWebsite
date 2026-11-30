@@ -34,11 +34,9 @@ function AIAutomationWithN8N() {
       <Singlecourse
         courseTitle="AI Automation with N8N"
         courseImage={courseImages.aiautomation}
-        aboutCourseText="Automation is transforming how businesses operate. Repetitive tasks that consume hours can be automated in minutes, saving costs and improving efficiency. N8N is a powerful open-source workflow automation platform that integrates with hundreds of tools and services, and when combined with AI, it creates intelligent automation systems that work for you 24/7.
+        aboutCourseText="Many routine tasks involve moving information between apps or repeating the same steps. This course shows you how to connect services and automate workflows with n8n, including ways to use AI in everyday business processes.
 
-Our AI Automation with N8N course teaches you to build automated workflows without coding. You'll learn to connect APIs, integrate applications, and create intelligent processes that handle everything from data entry to customer communication. Start simple: connect Airtable to Gmail, automate invoice processing, sync data across platforms. Progress to complex workflows: AI-powered customer responses, intelligent lead routing, automated report generation.
-
-By the end of this intensive 6-week course, you'll understand how to identify automation opportunities in any business, design workflows, and implement them using N8N and AI integrations. Freelancers and consultants using N8N automation skills command premium rates. Businesses desperately need people who can streamline their operations."
+You will build sample workflows for syncing information, processing invoices, routing leads, responding to customer queries, and preparing reports. Along the way, you will learn how to decide what is worth automating and how to test a workflow before relying on it."
         courseOutline={[
           "Introduction to Automation and N8N",
           "N8N Interface and Core Concepts",

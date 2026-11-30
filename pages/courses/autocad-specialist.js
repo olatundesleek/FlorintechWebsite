@@ -37,11 +37,9 @@ function AutocadSpecialist() {
         <Singlecourse
           courseTitle="AutoCad Specialist Course"
           courseImage={courseImages.autocad}
-          aboutCourseText="AutoCAD is the industry standard for architects, engineers, and designers across Africa and the world. If you can design in AutoCAD, you can work for construction companies, oil and gas firms, manufacturing businesses, or architectural firms—all booming sectors in Nigeria.
+          aboutCourseText="Use AutoCAD to turn design ideas into accurate technical drawings. The course covers 2D drafting and 3D design, along with layers, annotations, dimensioning, and the conventions that make drawings easy to read.
 
-Our AutoCAD specialist course teaches you to create precise 2D and 3D technical drawings, from building blueprints to mechanical parts. You'll master drawing tools, layers, annotations, dimensioning, and professional standards. You'll work on real projects: designing a house, creating mechanical assemblies, producing construction documents. By month two, you're building complex designs with professional accuracy. By the end, you understand CAD workflow exactly as employers expect.
-
-Nigeria's construction and engineering sectors constantly need AutoCAD specialists. You'll be job ready for technical positions, contract work with multinational firms, or high value freelance projects designing commercial and residential buildings."
+You will practise with building plans and mechanical components, then prepare drawings for professional use. This AutoCAD training in Ojo, Lagos is suited to learners interested in drafting, architecture, engineering, or construction."
           courseOutline={["Autocad 2D", "Autocad 3D"]}
           coursePrice="200,000"
           courseDuration="2 months"
