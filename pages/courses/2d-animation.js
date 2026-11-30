@@ -34,11 +34,9 @@ function TwoDAnimation() {
       <Singlecourse
         courseTitle="2D Animation"
         courseImage={courseImages.twodanimation}
-        aboutCourseText="Animation brings imagination to life. From animated explainer videos to character animations for games and films, 2D animators are in high demand. Our 2D animation course teaches you the art and craft of creating smooth, engaging animations that capture attention and tell stories.
+        aboutCourseText="Want to bring a character or short scene to life? In this 2D animation course, you will learn how timing, spacing, anticipation, and character design make movement feel convincing. You will also get hands-on practice with frame-by-frame animation in tools such as Adobe Animate and Toon Boom.
 
-You'll start with animation principles—timing, spacing, anticipation, and appeal—then learn frame-by-frame animation techniques. Master tools like Adobe Animate, Toon Boom, and Krita to create professional-quality animations. You'll build a portfolio of animated characters, short scenes, and explainer videos.
-
-During the course, you'll create increasingly complex projects: simple shape animations, character walk cycles, lip-syncing, and full animated sequences. By month three, you'll be creating polished pieces that showcase your unique style and technical skills. Agencies, studios, and online creators across Africa desperately need skilled 2D animators."
+The projects include walk cycles, lip-sync exercises, animated scenes, and an explainer video. By working through them, you will learn the process behind 2D animation and have finished pieces to develop for your portfolio."
         courseOutline={[
           "Introduction to Animation Principles",
           "Squash and Stretch",

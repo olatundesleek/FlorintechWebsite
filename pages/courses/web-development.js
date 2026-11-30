@@ -36,9 +36,9 @@ function WebDevelopment() {
       <Singlecourse
         courseTitle="Website Development"
         courseImage={courseImages.webdevelopment}
-        aboutCourseText="If you want to build websites or launch your tech career, our web development course teaches you the exact skills Nigerian employers and international clients demand. You’ll master HTML, CSS, and JavaScript—the core languages behind every website—then apply them to real projects that go into your portfolio.
+        aboutCourseText="This web development course starts with the building blocks of a website: HTML for structure, CSS for layout and styling, and JavaScript for interactivity. You will also learn to make pages work across mobile and desktop screens.
 
-Perfect for beginners and working professionals, you’ll learn responsive design so your sites work flawlessly on phones and desktops. By week three, you’re building actual web pages. By the end, you’ll understand how the web works from server to browser. You’ll be ready to take freelance projects, compete for junior developer roles in fintech companies, agencies, and startups, or build and launch client websites independently."
+As you build complete pages and small projects, you will see how the browser, page structure, and server fit together. The course is a hands-on introduction for beginners who want to learn how websites are made."
         courseOutline={[
           "Introduction to Web Development.",
           "HTML Fundamentals",

@@ -34,11 +34,9 @@ function FullStackWebDevelopment() {
       <Singlecourse
         courseTitle="Full-Stack website Development"
         courseImage={courseImages.fullstack}
-        aboutCourseText="Full stack developers are unicorns—they can build any feature, from frontend to database, making them invaluable to startups and valuable to enterprises. Our full stack web development course teaches you the MERN stack (MongoDB, Express, React, Node), the same technology used by fast growing tech companies across Africa.
+        aboutCourseText="Full-stack development means working on both the parts of a website users see and the systems behind them. This course introduces the MERN stack (MongoDB, Express, React, and Node.js) and shows how a React interface connects to backend APIs and a database.
 
-You'll start with frontend fundamentals, then move to React state management and routing. Next, Node.js and Express for backend APIs. Then you'll connect everything—frontend talking to database through your APIs. By month four, you're deploying full applications to production. You'll build projects like marketplace apps, task managers, and real time chat systems.
-
-Full stack developers are in high demand across tech companies and startups. You'll qualify for positions at tech companies, work on remote contracts, or founding your own SaaS product. You'll have all the skills to bring any web application idea to life."
+You will bring these pieces together in projects such as a marketplace, task manager, or chat application, and learn the basics of deployment. It is a practical introduction to both frontend and backend web development."
         courseOutline={[
           "Introduction to Web Development",
           "Understanding the web development ecosystem",

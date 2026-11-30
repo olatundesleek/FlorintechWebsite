@@ -35,11 +35,9 @@ function officeinformationmgt () {
       <Singlecourse
         courseTitle="Office Information Management"
         courseImage={courseImages.officemgt}
-        aboutCourseText="Office managers who can organize information efficiently are valuable in Lagos corporations—they save time, prevent chaos, and keep operations running smoothly. Our office information management course teaches you the software and systems enterprises use: Microsoft Office at an advanced level, Adobe tools for professional documents, and Peachtree for managing office finances and records.
+        aboutCourseText="Keeping office information organized takes a mix of good processes and practical computer skills. In this course, you will work with Microsoft Office, create business documents, organize digital files, and use spreadsheets to track information.
 
-You'll master complex Excel spreadsheets that track hundreds of data points, create professional documents with advanced Word features, organize files systematically, manage databases, and use software to streamline office workflows. You'll understand how information flows through organizations and how to optimize that flow. By the end, you can walk into any office and immediately make it more efficient.
-
-Companies and large organizations need skilled office professionals. You'll be job ready for senior administrative positions, office management roles, or specialized admin jobs across Lagos' corporate sector."
+You will also explore Adobe tools for professional documents and Peachtree for financial records. The exercises focus on common administrative tasks and how these tools can support everyday office work."
         courseOutline={[
           "computer Fundementals",
           "Microsoft Office Packages",

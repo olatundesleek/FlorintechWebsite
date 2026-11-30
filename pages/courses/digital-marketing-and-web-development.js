@@ -36,11 +36,9 @@ function digitalmediaandwebdevelopnment() {
       <Singlecourse
         courseTitle=" Digital Marketing And Web Development"
         courseImage={courseImages.digitalandwebdev2}
-        aboutCourseText="Businesses can't survive online without both digital marketing and a fast website—our digital marketing and web development course teaches you both. Master web development (HTML, CSS, JavaScript) to build fast websites, then learn digital marketing (SEO, social media, Google Ads) to drive traffic and sales to those sites. You become the complete solution businesses desperately need.
+        aboutCourseText="Want to understand both how a website is made and how people find it? This course combines web development with digital marketing. You will start with HTML, CSS, and JavaScript, then explore SEO, social media marketing, Google Ads, and website analytics.
 
-You'll create responsive websites that load quickly and convert visitors into customers, then optimize those sites for search engines so potential customers actually find them. You'll run paid ads on Facebook and Google, create viral social media content, and understand analytics. By week eight, you've launched a complete digital marketing campaign for a real business website—from designing the site to driving profitable traffic.
-
-This combination is highly valuable in the market. Companies across Lagos need professionals who understand both web development and marketing. You'll be ready to manage digital projects end to end, freelance to businesses scaling online, or take high value remote contracts."
+The projects bring the two subjects together: build a responsive website, plan how to promote it, and use analytics to review its performance. It is a broad, practical introduction to website development and online marketing."
         courseOutline={[
           "All courses in diploma in digital media",
           "All courses in web development",

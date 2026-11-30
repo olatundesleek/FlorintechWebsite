@@ -37,11 +37,9 @@ function Cybersecurity() {
       <Singlecourse
         courseTitle="Cybersecurity"
         courseImage={courseImages.Cybersecurity}
-        aboutCourseText="Cyberattacks cost Nigerian businesses millions annually—companies desperately need security professionals who can identify threats, secure networks, and protect data. Our cybersecurity course teaches you to think like a hacker so you can defend like a professional. You'll learn how systems get compromised, then how to prevent it.
+        aboutCourseText="Curious about how organizations protect their systems and data? This cybersecurity course introduces network security, threat analysis, encryption, secure coding, and security frameworks.
 
-You'll start with network security fundamentals, then move to threat analysis, encryption, secure coding, and security frameworks. You'll work with real world scenarios: responding to a security incident, securing a user database, detecting malicious traffic. You'll earn security certifications and build a portfolio that proves your capabilities to employers.
-
-Nigeria's fintech, banking, and tech sectors all prioritize cybersecurity. Your skills are immediately valuable—companies across industries need security expertise. You'll be job ready for bank security roles, fintech security positions, or lucrative remote contracts with tech companies."
+You will work through guided examples involving suspicious network activity, database protection, and incident response. The course provides a foundation in information security and a chance to practise applying security concepts to common scenarios."
         courseOutline={[
           "Introduction to Cybersecurity",
   "Cyber Threats and Attacks",

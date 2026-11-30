@@ -34,11 +34,9 @@ function VideoEditing() {
       <Singlecourse
         courseTitle="Professional Video Editing"
         courseImage={courseImages.videoediting}
-        aboutCourseText="Video content is king in today's digital world. Every business, creator, and marketer needs video—and they need skilled editors to produce it. Our professional video editing course teaches you to transform raw footage into compelling stories that engage audiences across YouTube, TikTok, Instagram, and corporate media.
+        aboutCourseText="A good edit helps the viewer follow the story. In this video editing course, you will work with shot selection, pacing, colour correction, and effects using software such as Adobe Premiere Pro.
 
-You'll start by learning the fundamentals of video production: understanding shot composition, color theory, and pacing. Then dive into industry-standard software like Adobe Premiere Pro. You'll work with real projects: cutting promotional videos, editing vlogs, color grading cinematic footage, and adding effects that bring stories to life.
-
-By the end of this course, you'll have a portfolio of polished videos and the skills to work as a freelance video editor, work for production studios, or manage video content for businesses. Video editors across Lagos command premium rates for quality work."
+Practice projects include promotional videos, vlogs, and short sequences. You will learn how to shape footage for different audiences and platforms while building a foundation in video production and editing."
         courseOutline={[
           "Introduction to Video Production and Editing",
           "Understanding Cinematography and Shot Composition",
